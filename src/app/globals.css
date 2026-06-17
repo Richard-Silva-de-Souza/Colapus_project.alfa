@@ -1,0 +1,200 @@
+body {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+.imputC {
+  position: absolute;
+  border: none;
+  outline: none;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+#atributos {
+  width: auto;
+  height: auto;
+  text-align: center;
+}
+
+#lvl {
+  position: absolute;
+  top: 20px;
+  left: 280px;
+}
+
+#cor {
+  top: 140px;
+  left: 75px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+
+}
+
+#vig {
+  top: 271px;
+  left: 75px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+
+}
+
+#ap {
+  top: 402px;
+  left: 73px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+
+}
+
+#men {
+  top: 140px;
+  left: 173px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+
+
+}
+
+#agi {
+  top: 271px;
+  left: 173px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+
+}
+
+#int {
+
+  top: 401px;
+  left: 173px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+}
+
+#head {
+  top: 90px;
+  left: 505px;
+  width: 70px;
+}
+
+#headHpAt {
+  top: 113px;
+  left: 505px;
+  width: 85px;
+}
+
+#armL {
+  top: 176px;
+  left: 329px;
+  width: 70px;
+}
+
+#armLHpAt {
+  top: 199px;
+  left: 329px;
+  width: 85px;
+}
+
+#chest {
+  top: 175px;
+  left: 460;
+  width: 30;
+}
+
+#chestHpAT {
+  top: 201px;
+  left: 460;
+  width: 45;
+}
+
+
+#armR {
+  top: 178px;
+  left: 549px;
+  width: 70px;
+}
+
+#armRHpAt {
+  top: 201px;
+  left: 549px;
+  width: 85px;
+}
+
+#wealt {
+  top: 225px;
+  left: 557;
+  width: 65px;
+}
+
+#wealtHpAt {
+  top: 248px;
+  left: 557;
+  width: 80px;
+}
+
+#legL {
+  top: 335px;
+  left: 328;
+  width: 70px;
+}
+
+#legLHpAt {
+  top: 359px;
+  left: 328;
+  width: 86px;
+}
+
+#legR {
+
+  top: 335px;
+  left: 548;
+  width: 71px;
+}
+
+#legRHpAt {
+
+  top: 359px;
+  left: 548;
+  width: 86px;
+}
+
+.hpAt {
+  background-color: black;
+  color: white;
+}
+
+#pericias {
+  height: 760px;
+}
+
+#per {
+  top: 70px;
+  left: 730;
+  width: 243;
+  height: 670px;
+  position: absolute;
+  border: none;
+  background-color: black;
+  color: white;
+}
+
+#iten {
+  top: 575px;
+  left: 32;
+  width: 630;
+  height: 168px;
+  position: absolute;
+  border: none;
+  background-color: black;
+  color: white;
+  text-align: start;
+}
